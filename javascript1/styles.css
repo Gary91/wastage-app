@@ -1,0 +1,76 @@
+.header {
+  padding: 60px;
+  text-align: center;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: #1a42bc;
+  color: white;
+  font-size: 30px;
+}
+
+table {
+  width: 90%;
+  font-family: cursive;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+thead {
+  background-color: #2563EB; /* table header blue */
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+tbody tr {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e7ff;
+  transition: background-color 0.2s;
+}
+
+tbody tr:hover {
+  background-color: #e0e7ff; /* light blue hover */
+}
+
+.productDropDiv {
+    margin: 5;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;     /* vertical center */
+    cursor: pointer;
+}
+
+.productSelect {
+  font-family: sans-serif;
+  background-color: darkgrey;
+  cursor: pointer;
+}
+
+.addBtn {
+  padding: 0px 10px;
+  background-color: darkgray;
+  cursor: pointer;
+}
+
+.productsDropdown {
+  background-color: darkgray;
+  cursor: pointer;
+  position: relative;
+  align-items: center;
+  display: flex;
+}
+
+.productsUnit {
+  background-color: darkgray;
+  cursor: pointer;
+  position: relative;
+  align-items: center;
+  display: flex;
+}

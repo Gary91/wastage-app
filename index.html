@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LaJupe Wastage App</title>
+    <link rel="stylesheet" href="javascript1/styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="javascript1/main.js"></script>
+    <!-- jQuery Library -->
+    <!-- Load Supabase client from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script>
+      // Initialize Supabase client
+      const supabaseUrl = "https://gezthozxtnnrhgbndmzz.supabase.co";
+      const supabaseKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdlenRob3p4dG5ucmhnYm5kbXp6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTU4Njg2NzUsImV4cCI6MjA3MTQ0NDY3NX0.QOeGf0t5_btDxcv1R6nxrvNjD2bh66aXRj5fz2vR9Is"; // paste your anon key here
+      const supabaseClient = supabase.createClient(supabaseUrl, supabaseKey);
+    </script>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Placeholder Header</h1>
+      <p>Placeholder Sub Header</p>
+      <a href="https://www.youtube.com/watch?v=PzKo1JPNf4s" target="_blank"> <img src="javascript1/images/Shivvy_app_pic.jpg" style="width:50px;height:60px;"></a>
+    </div>
+    <!-- Product Div -->
+    <div class="productDropDiv">
+      <!-- Product Category -->
+      <select id="prodSelect" class="productSelect">
+        <option value="">Select a Category</option>
+      </select>
+      <!-- Product Selection -->
+      <div class="productDropDiv">
+        <select id="productsDropdown" class="productsDropdown">
+          <option value="">Select a Product</option>
+        </select>
+      </div>
+      <div class="productDropDiv">
+        <select id="productsUnit" class="productsUnit">
+          <option value="">Select Unit</option>
+        </select>
+      </div>
+      <button type="button" id="addWastage" class="addBtn">+</button>
+    </div> 
+      <!-- Table placeholder -->
+    <table id="productsTable">
+      <thead>
+        <tr id="tableHeader"></tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <button id="btn_load" onclick="loadProducts()">Load Products</button>
+  </body>
+</html>
